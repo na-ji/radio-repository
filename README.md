@@ -1,9 +1,9 @@
 # Radio+ Logo Repository
 
-Logo repository for Radio+, served via GitHub Pages:
+Radio+ index URL (served via GitHub Pages):
 
 ```
-https://na-ji.github.io/radio-repository/
+https://na-ji.github.io/radio-repository/index.min.json
 ```
 
 The repository contains:
