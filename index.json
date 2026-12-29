@@ -286,7 +286,8 @@
     {
       "name": "ARL",
       "aliases": [
-        "aquitaine radio live"
+        "aquitaine radio live",
+        "ARL - Aquitaine Radio Live"
       ],
       "url": "logos/arl.png"
     },
@@ -312,6 +313,10 @@
     {
       "name": "ATTITUDE",
       "url": "logos/attitude.png"
+    },
+    {
+      "name": "Autoroute Info",
+      "url": "logos/autoroute-info.png"
     },
     {
       "name": "Autoroute INFO - Centre & Sud-Ouest",
@@ -1050,7 +1055,8 @@
     {
       "name": "DIRECT FM",
       "aliases": [
-        "Direct F M"
+        "Direct F M",
+        "D!rect FM"
       ],
       "url": "logos/direct-fm.png"
     },
@@ -1789,7 +1795,8 @@
       "name": "Forever",
       "aliases": [
         "GOLD FM",
-        "Gold F M"
+        "Gold F M",
+        "Forever La Radio"
       ],
       "url": "logos/forever.png"
     },
@@ -2268,6 +2275,14 @@
     {
       "name": "Guyane La 1ère",
       "url": "logos/guyane-la-1ere.png"
+    },
+    {
+      "name": "Générations 101.5",
+      "url": "logos/generations-101-5.png"
+    },
+    {
+      "name": "Générations 89.2",
+      "url": "logos/generations-89-2.png"
     },
     {
       "name": "Générations DKL",
@@ -3107,7 +3122,10 @@
     },
     {
       "name": "Le Figaro Radio",
-      "url": "logos/le-figaro-radio.png"
+      "url": "logos/le-figaro-radio.png",
+      "aliases": [
+        "Figaro Radio"
+      ]
     },
     {
       "name": "LE POSTE PARISIEN",
@@ -3782,7 +3800,10 @@
     },
     {
       "name": "NOSTALGIE",
-      "url": "logos/nostalgie.png"
+      "url": "logos/nostalgie.png",
+      "aliases": [
+        "Nostalgie Pays du Mont Blanc"
+      ]
     },
     {
       "name": "NOSTALGIE 100% FRANCAIS 80",
@@ -4263,7 +4284,8 @@
         "Energe",
         "energie",
         "N R J",
-        "energy"
+        "energy",
+        "NRJ Saint-Martin"
       ],
       "url": "logos/nrj.png"
     },
@@ -5440,7 +5462,10 @@
     },
     {
       "name": "PLEIN COEUR",
-      "url": "logos/plein-coeur.png"
+      "url": "logos/plein-coeur.png",
+      "aliases": [
+        "Plein Coeur Auvergne"
+      ]
     },
     {
       "name": "Polynésie La 1ère",
@@ -5618,6 +5643,10 @@
       "url": "logos/radio-camargue.png"
     },
     {
+      "name": "Radio Campus",
+      "url": "logos/radio-campus.png"
+    },
+    {
       "name": "Radio Campus Lille",
       "url": "logos/radio-campus-lille.png"
     },
@@ -5635,7 +5664,10 @@
     },
     {
       "name": "RADIO CONTACT",
-      "url": "logos/radio-contact.png"
+      "url": "logos/radio-contact.png",
+      "aliases": [
+        "Radio Contact Marne"
+      ]
     },
     {
       "name": "Radio Contact FM 72",
@@ -6228,6 +6260,10 @@
         "V F M"
       ],
       "url": "logos/radio-vfm.png"
+    },
+    {
+      "name": "Radio Vinci Autoroutes",
+      "url": "logos/radio-vinci-autoroutes.png"
     },
     {
       "name": "Radio VINCI Autoroutes - Alpes Provence",
@@ -6824,7 +6860,8 @@
       "aliases": [
         "R T L 2",
         "RTL deux",
-        "air thé elle deux"
+        "air thé elle deux",
+        "RTL2 Mulhouse"
       ],
       "url": "logos/rtl2.png"
     },
@@ -6943,7 +6980,14 @@
     },
     {
       "name": "Saint-Pierre-et-Miquelon La 1ère",
-      "url": "logos/saint-pierre-et-miquelon-la-1ere.png"
+      "url": "logos/saint-pierre-et-miquelon-la-1ere.png",
+      "aliases": [
+        "Saint-Pierre et Miquelon La Première"
+      ]
+    },
+    {
+      "name": "Sanef 107.7",
+      "url": "logos/sanef-107-7.png"
     },
     {
       "name": "Sanef 107.7 Ile-de-France",
@@ -7056,6 +7100,10 @@
     {
       "name": "SEVEN URBAN",
       "url": "logos/seven-urban.png"
+    },
+    {
+      "name": "Skyrock",
+      "url": "logos/skyrock.png"
     },
     {
       "name": "SOFT RADIO",
@@ -7589,7 +7637,10 @@
     },
     {
       "name": "Wallis-et-Futuna La 1ère",
-      "url": "logos/wallis-et-futuna-la-1ere.png"
+      "url": "logos/wallis-et-futuna-la-1ere.png",
+      "aliases": [
+        "Wallis-et-Futuna La Première"
+      ]
     },
     {
       "name": "WIT 100% Français",
