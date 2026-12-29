@@ -356,6 +356,10 @@
       "url": "logos/bfm-radio.png"
     },
     {
+      "name": "Black Box",
+      "url": "logos/black-box.png"
+    },
+    {
       "name": "BLACK MUSIC by ALLZIC",
       "aliases": [
         "ALLZIC RADIO BLACK MUSIC",
@@ -2424,6 +2428,10 @@
       "url": "logos/ibiza-world-club-tour-channel.png"
     },
     {
+      "name": "Ici",
+      "url": "logos/ici.png"
+    },
+    {
       "name": "ici Alsace",
       "aliases": [
         "France Bleu Alsace"
@@ -4098,11 +4106,11 @@
     },
     {
       "name": "NOSTALGIE PEPITES MAXI 45 TOURS",
-      "url": "logos/nostalgie-pepites-maxi-45-tours.png"
+      "url": "logos/nostalgie-pepites-maxi-45-tours-b.png"
     },
     {
       "name": "NOSTALGIE PEPITES MAXI 45 TOURS",
-      "url": "logos/nostalgie-pepites-maxi-45-tours-b.png"
+      "url": "logos/nostalgie-pepites-maxi-45-tours.png"
     },
     {
       "name": "NOSTALGIE PHIL COLLINS",
@@ -6385,6 +6393,10 @@
     {
       "name": "Replay News",
       "url": "logos/replay-news.png"
+    },
+    {
+      "name": "RFI",
+      "url": "logos/rfi.png"
     },
     {
       "name": "RFI - Radio France Internationale",
