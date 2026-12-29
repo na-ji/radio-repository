@@ -878,9 +878,6 @@
     },
     {
       "name": "CLASSIC FM",
-      "aliases": [
-        "classique FM"
-      ],
       "url": "logos/classic-fm.png"
     },
     {
@@ -2071,10 +2068,6 @@
     {
       "name": "GALAXIE 100% VINYLS",
       "url": "logos/galaxie-100-vinyls.png"
-    },
-    {
-      "name": "GALAXIE HARD",
-      "url": "logos/galaxie-hard-b.png"
     },
     {
       "name": "GALAXIE HARD",
@@ -4124,10 +4117,6 @@
     {
       "name": "NOSTALGIE PARTY 80",
       "url": "logos/nostalgie-party-80.png"
-    },
-    {
-      "name": "NOSTALGIE PEPITES MAXI 45 TOURS",
-      "url": "logos/nostalgie-pepites-maxi-45-tours-b.png"
     },
     {
       "name": "NOSTALGIE PEPITES MAXI 45 TOURS",
